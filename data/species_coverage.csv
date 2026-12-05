@@ -243,7 +243,7 @@ ff0a74a5e7173192,Scolopendra gigantea,INDEX_ONLY_NOT_IN_CURRENT_CATALOG,False,Tr
 dda52054a6e81fea,Selenocosmia arndsti,CURRENT_SEED_OR_EXTENSION,True,True,0,28,0,28,28,9,12,15,0,0,0,28,0,0,0,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN"":7,""cc-by-nc"":21}"
 b789b7a8d6865b11,Selenocosmia aruana,CURRENT_SEED_OR_EXTENSION,True,True,0,0,1,1,1,9,12,15,8,11,14,1,0,0,0,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN_PENDING_VERIFICATION"":1}"
 80e4bcc4b8262a13,Selenocosmia crassipes,CURRENT_SEED_OR_EXTENSION,True,True,7,30,0,30,37,9,12,15,0,0,0,37,7,0,2,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN"":5,""cc-by"":7,""cc-by-nc"":24,""cc-by-nc-nd"":1}"
-907caf4dcada789d,Selenocosmia kovariki,CURRENT_SEED_OR_EXTENSION,True,True,0,1,0,1,1,9,12,15,8,11,14,1,0,0,0,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN_PENDING_VERIFICATION"":1}"
+907caf4dcada789d,Selenocosmia kovariki,CURRENT_SEED_OR_EXTENSION,True,True,0,3,0,3,3,9,12,15,6,9,12,3,0,0,0,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN_PENDING_VERIFICATION"":1,""cc-by-nc"":2}"
 d88bb99fa21011b5,Sicarius thomisoides,CURRENT_SEED_OR_EXTENSION,True,True,18,30,0,30,48,9,12,15,0,0,0,48,18,0,0,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN"":8,""cc-by"":17,""cc-by-nc"":22,""cc0"":1}"
 e3e5a84eb4c0607e,Stichoplastoris obelix,CURRENT_SEED_OR_EXTENSION,True,True,0,5,0,5,5,9,12,15,4,7,10,5,0,0,0,0,0,PENDING_HUMAN_REVIEW,"{""cc-by-nc"":4,""cc-by-sa"":1}"
 19be4bffa466a977,Stromatopelma calceatum,CURRENT_SEED_OR_EXTENSION,True,True,2,30,0,30,32,9,12,15,0,0,0,32,2,0,0,0,0,PENDING_HUMAN_REVIEW,"{""UNKNOWN"":5,""cc-by-nc"":24,""cc-by-nc-sa"":1,""cc0"":2}"
