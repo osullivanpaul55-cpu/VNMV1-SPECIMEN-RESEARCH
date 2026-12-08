@@ -6,7 +6,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:f3787c4b515c:34451468",
@@ -8744,8 +8744,8 @@
       "scientific_name": "Aspinochilus rufus",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:634687512",
@@ -9500,7 +9500,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "87b1db096a7ff2af": {
@@ -10970,7 +10970,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:cd5e7cdf8a28:29677896",
@@ -11258,8 +11258,8 @@
       "scientific_name": "Avicularia huriana",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:16382384",
@@ -14504,8 +14504,8 @@
       "scientific_name": "Bacillochilus xenostridulans",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:9f5855dee85b:76578785",
@@ -14581,8 +14581,8 @@
           "species_sex_anatomy_review": "PENDING"
         }
       ],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:754223003",
@@ -15383,7 +15383,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:472639645",
@@ -31562,7 +31562,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:bcac939d4c46:146855579",
@@ -32950,7 +32950,7 @@
         }
       ],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:360498521",
@@ -34096,7 +34096,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "523bae6ba16814db": {
@@ -35247,8 +35247,8 @@
       "scientific_name": "Cyriocosmus sellatus",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:612858659",
@@ -35535,7 +35535,7 @@
         }
       ],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:329016485",
@@ -38978,7 +38978,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "ffe239d36d2ed81a": {
@@ -39972,8 +39972,8 @@
       "scientific_name": "Eucratoscelus pachypus",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:92464385",
@@ -40705,15 +40705,15 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "b13f2f4cb58b71f7": {
       "scientific_name": "Gigathele gigas",
       "research_only": true,
       "candidates": [],
-      "last_state": "LINK_RESEARCH_READY",
-      "last_cycle": 3,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:692641494",
@@ -41172,15 +41172,15 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "82d12550dc127b3b": {
       "scientific_name": "Hapalopus vangoghi",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "NO_CANDIDATES",
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "e3cab69db7e4f893": {
@@ -48493,8 +48493,8 @@
       "scientific_name": "Heterothele villosella",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "NO_CANDIDATES",
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "05c69061264ea61e": {
@@ -55579,7 +55579,7 @@
         }
       ],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:738806481",
@@ -56302,8 +56302,8 @@
       "scientific_name": "Idiothele mira",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:463728682",
@@ -59005,8 +59005,8 @@
           "species_sex_anatomy_review": "PENDING"
         }
       ],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:355337616",
@@ -62214,7 +62214,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:e47aa2f3356d:198651156",
@@ -62468,7 +62468,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:631108109",
@@ -64949,8 +64949,8 @@
       "scientific_name": "Lyrognathus giannisposatoi",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:e11d6f9f4792:76639023",
@@ -66549,8 +66549,8 @@
       "scientific_name": "Magnacrus tongmianensis",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:f7bb2a3b5cd6:123542463",
@@ -67164,7 +67164,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:f1814a9785cf:13600596",
@@ -67243,7 +67243,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "e551e88e364f57ef": {
@@ -67788,7 +67788,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:1a1e7c84d61f:92589893",
@@ -68626,7 +68626,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:611359320",
@@ -70020,7 +70020,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:13403822",
@@ -70105,8 +70105,8 @@
       "scientific_name": "Neoholothele fasciaaurinigra",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:751759329",
@@ -71993,7 +71993,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:ea4cfd0ae468:11612683",
@@ -78372,7 +78372,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:568371136",
@@ -78572,8 +78572,8 @@
       "scientific_name": "Pamphobeteus solaris",
       "research_only": true,
       "candidates": [],
-      "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "1e4b7f98d5bf7ca6": {
@@ -79162,8 +79162,8 @@
       "scientific_name": "Pamphobeteus vespertinus",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:719183943",
@@ -90149,8 +90149,8 @@
       "scientific_name": "Phormictopus cautus",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:437957160",
@@ -90269,8 +90269,8 @@
       "scientific_name": "Phormictopus cochleasvorax",
       "research_only": true,
       "candidates": [],
-      "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "0932ac045a29deff": {
@@ -158584,7 +158584,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:454004337",
@@ -161524,7 +161524,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:491472135",
@@ -161924,7 +161924,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:288105468",
@@ -163560,8 +163560,8 @@
       "scientific_name": "Poecilotheria smithi",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:599747625",
@@ -170629,7 +170629,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "d8ab27a812524e45": {
@@ -174180,7 +174180,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "80e4bcc4b8262a13": {
@@ -175202,9 +175202,48 @@
     "907caf4dcada789d": {
       "scientific_name": "Selenocosmia kovariki",
       "research_only": true,
-      "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "candidates": [
+        {
+          "photo_key": "inat:770289165",
+          "observation_id": 418115722,
+          "photo_id": 770289165,
+          "taxon": "Selenocosmia kovariki",
+          "observation_quality_grade": "needs_id",
+          "link_only": false,
+          "redistribution_allowed_by_collector": true,
+          "license_code": "cc-by",
+          "license_url": null,
+          "license_research_status": "CC0_OR_CC_BY_CANDIDATE",
+          "research_use_status": "USE_SOURCE_LINK_IMMEDIATELY_FOR_RESEARCH",
+          "license_version": "UNVERIFIED_SOURCE_CHECK_REQUIRED",
+          "attribution": "(c) Haocong_Cat, some rights reserved (CC BY)",
+          "source_url": "https://www.inaturalist.org/observations/418115722",
+          "review_preview_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770289165/large.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770289165/large.jpg",
+          "sex": "UNKNOWN_UNVERIFIED",
+          "taxon_authority": "COMMUNITY_NEEDS_ID_NOT_USER_APPROVED",
+          "rights_verdict": "CANDIDATE_METADATA_ONLY_NOT_GENERATION_CLEARED",
+          "review_state": "PENDING",
+          "pose_id": "UNREVIEWED",
+          "pose_review_status": "VISUAL_REVIEW_REQUIRED",
+          "unverified_observer_text_pose_hints": [],
+          "unverified_observer_behaviour_hints": [],
+          "sha256": "ccff0ab3ce70bae103ab61c9068804068be510f0f0171777aa448c1863e0b53f",
+          "bytes": 261708,
+          "width": 1024,
+          "height": 683,
+          "archive_member": "media/907caf4dcada789d/770289165.jpg",
+          "same_observation_reference_group": 418115722,
+          "approved_for_imagegen": false,
+          "archive_url": "https://github.com/osullivanpaul55-cpu/VNMV1-SPECIMEN-RESEARCH/releases/download/photo-candidates-run-100/shard-2.zip",
+          "archive_sha256": null,
+          "archive_asset": "shard-2.zip",
+          "license_verification": "PENDING_HUMAN_SOURCE_CHECK",
+          "species_sex_anatomy_review": "PENDING"
+        }
+      ],
+      "last_state": "REVIEW_REQUIRED",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:907caf4dcada:123541978",
@@ -176709,8 +176748,8 @@
       "scientific_name": "Stichoplastoris obelix",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:477094704",
@@ -177708,7 +177747,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:470026230",
@@ -186410,8 +186449,8 @@
       "scientific_name": "Typhochlaena amma",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:552501863",
@@ -186803,7 +186842,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:356507295",
@@ -188720,8 +188759,8 @@
       "scientific_name": "Warmiru longicolli",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:703768766",
@@ -190967,16 +191006,16 @@
       "scientific_name": "Phormingochilus hatihati",
       "research_only": true,
       "candidates": [],
-      "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "f1384717899f71f5": {
       "scientific_name": "Phormingochilus pennellhewlettorum",
       "research_only": true,
       "candidates": [],
-      "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "18fdf200ef8a8d67": {
@@ -194646,7 +194685,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "commons:ecf27de7621a:92589893",
@@ -195497,7 +195536,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "84d12a63dd3f752f": {
@@ -195505,15 +195544,15 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "30bbc340d5bbb4dd": {
       "scientific_name": "Orphnaecus philippinus",
       "research_only": true,
       "candidates": [],
-      "last_state": "ALREADY_COLLECTED_OR_NO_NEW_LEADS",
-      "last_cycle": 72,
+      "last_state": "RETRY_DISCOVERY",
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "gbif:be8350c6faf7:5069733707:8c3945ad7108",
@@ -195822,7 +195861,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "NO_CANDIDATES",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": []
     },
     "6383c4eb2afc3ba2": {
@@ -198260,7 +198299,7 @@
       "research_only": true,
       "candidates": [],
       "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_cycle": 73,
       "link_only_leads": [
         {
           "photo_key": "inat:457473060",
@@ -198295,14 +198334,14 @@
       "scientific_name": "Thrixopelma pruriens",
       "research_only": true,
       "candidates": [],
-      "last_state": "RETRY_DISCOVERY",
-      "last_cycle": 72,
+      "last_state": "NO_CANDIDATES",
+      "last_cycle": 73,
       "link_only_leads": []
     }
   },
-  "discovered_candidate_count": 1511,
+  "discovered_candidate_count": 1512,
   "image_generation_connected": false,
   "approved_photo_count": 0,
-  "last_cycle": 72,
+  "last_cycle": 73,
   "unlicensed_link_research_lead_count": 5105
 }
